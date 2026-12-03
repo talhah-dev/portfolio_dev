@@ -40,3 +40,5 @@ next-env.d.ts
 .content-collections
 
 AGENTS.md
+/.agents
+/brag-output
