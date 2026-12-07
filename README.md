@@ -1,31 +1,37 @@
 <div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
+  <a href="https://github.com/talhah-dev/portfolio_dev/raw/master/public/demo.mp4">
+    <img alt="M Talha Portfolio Demo" src="./public/demo-poster.jpg" width="90%" />
+  </a>
+  <br />
+  <sub>Click the preview above to watch the <a href="./public/demo.mp4">portfolio launch video (MP4)</a> or visit <a href="https://talhah.vercel.app/">talhah.vercel.app</a></sub>
 </div>
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+# M Talha — Portfolio
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+Personal portfolio website for **M Talha** (Full-Stack & AI Engineer) — live at **[talhah.vercel.app](https://talhah.vercel.app/)**.
 
-# Features
+Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Content Collections**, **Shadcn UI**, **Magic UI**, and **GitHub Contributions Calendar**.
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+## Features
 
-# Getting Started Locally
+- **Structured Profile Data:** Centralized configuration in [`src/data/resume.tsx`](./src/data/resume.tsx) for bio, categorized tech skills, work experience, education, projects, and social links
+- **GitHub Contributions Graph:** Live contribution calendar powered by `react-github-calendar` with automatic light/dark theme sync
+- **Categorized Tech Stack:** Custom SVG icons across AI & Agentic Systems (LangChain, LangGraph), Frontend, Backend & Databases (PostgreSQL, Neon DB, Drizzle ORM, Zod, Clerk), and DevOps/Cloud (Docker, AWS S3, Vercel, Cloudinary)
+- **MDX Blog:** Built-in technical blog powered by Content Collections and Shiki syntax highlighting
+- **Responsive & Theme-Aware:** Light and dark mode support with a floating macOS-style navigation dock
 
-1. Clone this repository to your local machine:
+## Getting Started Locally
+
+1. Clone the repository:
 
    ```bash
-   git clone https://github.com/dillionverma/portfolio
+   git clone https://github.com/talhah-dev/portfolio_dev.git
    ```
 
-2. Move to the cloned directory
+2. Navigate to the project directory:
 
    ```bash
-   cd portfolio
+   cd portfolio_dev
    ```
 
 3. Install dependencies:
@@ -34,14 +40,16 @@ Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://
    pnpm install
    ```
 
-4. Start the local Server:
+4. Start the development server:
 
    ```bash
    pnpm dev
    ```
 
-5. Open the [Config file](./src/data/resume.tsx) and make changes
+5. Open [http://localhost:3000](http://localhost:3000) in your browser and customize [`src/data/resume.tsx`](./src/data/resume.tsx).
 
-# License
+## Links
 
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+- **Live Portfolio:** [https://talhah.vercel.app/](https://talhah.vercel.app/)
+- **GitHub:** [https://github.com/talhah-dev](https://github.com/talhah-dev)
+- **Instagram:** [https://www.instagram.com/m_talha.h/](https://www.instagram.com/m_talha.h/)
