@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://github.com/talhah-dev/portfolio_dev/raw/master/public/demo.mp4">
-    <img alt="M Talha Portfolio Demo" src="./public/demo-poster.jpg" width="90%" />
+  <a href="https://talhah.vercel.app/">
+    <img alt="M Talha Portfolio Demo" src="./public/demo.gif" width="90%" />
   </a>
   <br />
-  <sub>Click the preview above to watch the <a href="./public/demo.mp4">portfolio launch video (MP4)</a> or visit <a href="https://talhah.vercel.app/">talhah.vercel.app</a></sub>
+  <sub>Live at <a href="https://talhah.vercel.app/">talhah.vercel.app</a> • <a href="./public/demo.mp4">Watch HD MP4 with audio</a></sub>
 </div>
 
 # M Talha — Portfolio
